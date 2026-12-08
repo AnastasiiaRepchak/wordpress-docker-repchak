@@ -1,0 +1,16 @@
+# Environment variables and secrets
+.env
+
+# Private SSL keys
+*.key
+
+# Backup files
+*.backup
+*.bak
+*.old
+
+# Temporary files
+*.log
+
+# WordPress generated files
+wp-content/cache/
